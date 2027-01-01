@@ -4,3 +4,4 @@
 - UnionFind / DisjointSet
 - HashMap
 - CircularQueue
+- Vector
